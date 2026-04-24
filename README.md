@@ -13,8 +13,11 @@ This space is where I share my journey from projects and experiments to everythi
 **Skills & Tools**
 
 React • JS • Bash
+
 App & Software Development
+
 Linux (Kali/Debian)
+
 Security Fundamentals (Wireshark, Nmap, Burp Suite)
 
 ##
@@ -22,5 +25,7 @@ Security Fundamentals (Wireshark, Nmap, Burp Suite)
 **Current Focus**
 
 Building and growing NitePlan
+
 Mobile & web app development
+
 Creating practical, user-focused software
